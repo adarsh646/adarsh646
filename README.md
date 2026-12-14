@@ -1,6 +1,6 @@
 ### 👋 Hi there, I'm Adarsh VK!
 
-![Profile Views](https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&color=brightgreen&style=flat-square)
+![Profile Views](https://komarev.com/ghpvc/?username=adarsh646&color=brightgreen&style=flat-square)
 
 MCA graduate passionate about building full-stack web, mobile, and ML applications—and ensuring software quality through structured testing and implementation.
 
@@ -22,16 +22,16 @@ MCA graduate passionate about building full-stack web, mobile, and ML applicatio
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 #### Featured Projects
-* **[Green Geo Farm](https://github.com/YOUR_GITHUB_USERNAME)** — AI-based cattle behavior monitoring system using computer vision, FastAPI, and MERN.
-* **[ARISE](https://github.com/YOUR_GITHUB_USERNAME)** — Personalized fitness mobile app built with Flutter and Python featuring live workout posture correction.
-* **[Chitty Register](https://github.com/YOUR_GITHUB_USERNAME)** — Web application built with PHP & HTML for the IIIT Kottayam staff cooperative society.
+* **[Green Geo Farm](https://github.com/adarsh646)** — AI-based cattle behavior monitoring system using computer vision, FastAPI, and MERN.
+* **[ARISE](https://github.com/adarsh646)** — Personalized fitness mobile app built with Flutter and Python featuring live workout posture correction.
+* **[Chitty Register](https://github.com/adarsh646)** — Web application built with PHP & HTML for the IIIT Kottayam staff cooperative society.
 
 #### My GitHub contributions summary
 
 <p align="left">
-  <img src="https://streak-stats.demolab.com/?user=YOUR_GITHUB_USERNAME&theme=dark" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com/?user=adarsh646&theme=dark" alt="GitHub Streak" />
 </p>
 
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=dark" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=adarsh646&show_icons=true&theme=dark" alt="GitHub Stats" />
 </p>
