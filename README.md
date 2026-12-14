@@ -1,4 +1,4 @@
-### 👋 Hi there, I'm Adarsh VK!
+### I'm Adarsh VK!
 
 ![Profile Views](https://komarev.com/ghpvc/?username=adarsh646&color=brightgreen&style=flat-square)
 
