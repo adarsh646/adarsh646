@@ -32,6 +32,4 @@ MCA graduate passionate about building full-stack web, mobile, and ML applicatio
   <img src="https://streak-stats.demolab.com/?user=adarsh646&theme=dark" alt="GitHub Streak" />
 </p>
 
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=adarsh646&show_icons=true&theme=dark" alt="GitHub Stats" />
-</p>
+
